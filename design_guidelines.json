@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "name": "Organic Glass E-Commerce",
+    "description": "A fusion of earthy botanical aesthetics with modern frosted glassmorphism. High trust, tactile feel, and fluid motion.",
+    "tone": "Natural, Premium, Transparent, Fluid"
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "Use for all section titles, product names, and hero text. Tight tracking (-0.02em)."
+    },
+    "body": {
+      "fontFamily": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Use for descriptions, prices, and UI elements. Normal tracking."
+    },
+    "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "primary": "#8D8741",
+      "secondary": "#659DBD",
+      "accent": "#DAAD86",
+      "border": "#BC986A",
+      "background": "#FBEEC1",
+      "glass_surface": "rgba(255, 255, 255, 0.4)",
+      "glass_border": "rgba(255, 255, 255, 0.6)"
+    },
+    "functional_mapping": {
+      "background": "bg-[#FBEEC1]",
+      "text_primary": "text-[#2A2A2A]",
+      "text_secondary": "text-[#5A5A5A]",
+      "primary_button": "bg-[#8D8741] text-white hover:bg-[#7A7535]",
+      "secondary_button": "bg-[#659DBD] text-white hover:bg-[#548BAD]",
+      "cta_button": "bg-[#DAAD86] text-[#2A2A2A] hover:bg-[#C99C75]",
+      "border_subtle": "border-[#BC986A]/30",
+      "border_focus": "border-[#8D8741]",
+      "success": "#8D8741",
+      "error": "#D64545"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "card": "bg-white/40 backdrop-blur-md border border-white/50 shadow-sm hover:shadow-lg transition-all duration-300",
+      "overlay": "bg-white/60 backdrop-blur-xl border-b border-white/20",
+      "modal": "bg-[#FBEEC1]/90 backdrop-blur-2xl border border-white/40 shadow-2xl"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]"
+    },
+    "radius": {
+      "default": "rounded-xl",
+      "button": "rounded-full",
+      "input": "rounded-lg"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-16 lg:py-24",
+    "grids": {
+      "bento": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "product_list": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+      "dashboard": "grid grid-cols-12 gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "h-12 px-8 rounded-full bg-[#8D8741] text-white font-semibold shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300",
+      "secondary": "h-12 px-8 rounded-full bg-white/50 text-[#8D8741] border border-[#8D8741]/20 hover:bg-white/80 transition-all duration-300",
+      "icon": "p-3 rounded-full bg-white/40 hover:bg-white/80 text-[#8D8741] transition-colors"
+    },
+    "cards": {
+      "product": "group relative bg-white/30 backdrop-blur-sm border border-white/40 rounded-2xl overflow-hidden hover:bg-white/50 transition-all duration-500",
+      "feature": "p-8 bg-white/20 backdrop-blur-md border border-white/30 rounded-3xl hover:border-[#8D8741]/30 transition-colors"
+    },
+    "inputs": {
+      "default": "h-12 bg-white/50 border border-[#BC986A]/30 rounded-lg px-4 focus:ring-2 focus:ring-[#8D8741]/20 focus:border-[#8D8741] transition-all outline-none placeholder:text-gray-400"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "main": "https://images.pexels.com/photos/7318905/pexels-photo-7318905.jpeg",
+      "alt": "Happy shopper with bags"
+    },
+    "categories": {
+      "electronics": "https://images.pexels.com/photos/3646165/pexels-photo-3646165.jpeg",
+      "fashion": "https://images.pexels.com/photos/8485650/pexels-photo-8485650.jpeg",
+      "home": "https://images.pexels.com/photos/32913099/pexels-photo-32913099.jpeg",
+      "beauty": "https://images.pexels.com/photos/34833648/pexels-photo-34833648.jpeg"
+    },
+    "products": [
+      "https://images.pexels.com/photos/29684687/pexels-photo-29684687.jpeg",
+      "https://images.pexels.com/photos/5237706/pexels-photo-5237706.jpeg",
+      "https://images.pexels.com/photos/28055254/pexels-photo-28055254.jpeg",
+      "https://images.pexels.com/photos/6688574/pexels-photo-6688574.jpeg"
+    ],
+    "user": {
+      "avatar": "https://images.pexels.com/photos/33871730/pexels-photo-33871730.jpeg"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-out",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-700",
+    "stagger": "stagger-100"
+  },
+  "instructions_to_main_agent": [
+    "1. THEME SETUP: Update tailwind.config.js to include the custom colors and font families immediately.",
+    "2. GLASSMORPHISM: Do not use solid white backgrounds for cards. Always use the 'bg-white/40' or similar translucent values defined in 'visual_enhancers'.",
+    "3. BACKGROUND: The body background MUST be #FBEEC1. This is critical for the glass effect to work.",
+    "4. SHADCN: When using Shadcn components, override their default 'bg-background' or 'bg-card' classes with the glassmorphism classes defined here.",
+    "5. IMAGES: Use 'object-cover' for all images to ensure they fill their containers beautifully without distortion.",
+    "6. SPACING: Use generous padding (p-6, p-8) inside glass cards to let the content breathe.",
+    "7. BORDERS: Use very subtle borders (white/40 or #BC986A/30). Heavy borders will ruin the glass effect."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
