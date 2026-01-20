@@ -54,7 +54,7 @@ code {
         @apply border-border;
     }
     body {
-        @apply text-foreground;
+        color: #2A2A2A;
     }
 }
 
